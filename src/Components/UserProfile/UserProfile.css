@@ -1,0 +1,112 @@
+/* Container and background */
+.userprofile-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('../../assets/c.png') no-repeat center center/cover;
+    font-family: 'Arial', sans-serif;
+    padding: 40px;
+}
+
+/* Profile card */
+.userprofile-card {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 40px 35px;
+    border-radius: 18px;
+    width: 460px;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    text-align: center;
+    border-top: 6px solid #ff4c4c;
+    transition: all 0.5s ease;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeIn 0.7s forwards;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Title */
+.userprofile-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff4c4c;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+/* User info */
+.userprofile-info p {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+/* Buttons container */
+.userprofile-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px; 
+    width: 25rem;
+    margin-top: 25px;
+    flex-wrap: wrap; 
+}
+
+/* Buttons general style */
+.userprofile-buttons button {
+    flex: 1;
+    padding: 12px 0;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Update button */
+.userprofile-buttons .update-btn {
+    background: #ff4c4c;
+    color: #fff;
+}
+
+.userprofile-buttons .update-btn:hover {
+    background: #e60000;
+    transform: translateY(-2px);
+}
+
+/* Delete button */
+.userprofile-buttons .delete-btn {
+    background: #444;
+    color: #ff4c4c;
+}
+
+.userprofile-buttons .delete-btn:hover {
+    background: #ff4c4c;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Booking button */
+.userprofile-buttons .booking-btn {
+    background: #00bfff;
+    color: #fff;
+}
+
+.userprofile-buttons .booking-btn:hover {
+    background: #0099cc;
+    transform: translateY(-2px);
+}
+
+/* Loading and error text */
+.userprofile-loading, .userprofile-error {
+    font-size: 18px;
+    color: #ff4c4c;
+    text-align: center;
+}

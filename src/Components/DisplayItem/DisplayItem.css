@@ -1,0 +1,96 @@
+.displayInventoryPage {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.displayInventoryTitle {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #2d3e50;
+}
+
+.displayInventoryTableWrapper {
+  overflow-x: auto;
+}
+
+.displayInventoryTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.displayInventoryTable th,
+.displayInventoryTable td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.displayInventoryTable th {
+  background-color: #4a90e2;
+  color: white;
+  font-weight: 600;
+}
+
+.displayInventoryTable tr:hover {
+  background-color: #f1f7ff;
+}
+
+.inventoryItemImage {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.inventoryButton {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.inventoryButton:hover {
+  transform: scale(1.05);
+}
+
+.updateBtn {
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+.updateBtn:hover {
+  background-color: #357abd;
+}
+
+.deleteBtn {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background-color: #c0392b;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

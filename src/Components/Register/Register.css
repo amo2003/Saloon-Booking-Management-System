@@ -1,0 +1,95 @@
+/* Full-page background for Register */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('../../assets/c.png') no-repeat center center/cover;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Card style */
+.register-card {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 45px 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+    width: 420px;
+    text-align: center;
+    color: #fff;
+    border-top: 6px solid #ff4c4c; /* red accent */
+}
+
+/* Title */
+.register-title {
+    margin-bottom: 28px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff4c4c;
+    text-transform: uppercase;
+}
+
+/* Form styling */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.register-form label {
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.register-form input {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.866);
+    color: #fff;
+}
+
+/* Input focus effect */
+.register-form input:focus {
+    border: 2px solid #ff4c4c;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Submit Button */
+.register-button {
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background: #ff4c4c;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-button:hover {
+    background: #e60000;
+    transform: translateY(-2px);
+}
+
+/* Link to login */
+.register-link {
+    margin-top: 22px;
+    font-size: 15px;
+    color: #fff;
+}
+
+.register-link a {
+    color: #ff4c4c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,54 @@
+.bookingprofile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000000;
+  font-family: 'Arial', sans-serif;
+  padding: 40px;
+}
+
+.bookingprofile-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.bookingprofile-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.bookingprofile-info p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.back-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #e00000;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #0099cc;
+  transform: translateY(-2px);
+}
+
+.bookingprofile-loading, .bookingprofile-error {
+  font-size: 18px;
+  text-align: center;
+  color: #ff4c4c;
+}
+
